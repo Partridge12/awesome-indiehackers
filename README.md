@@ -168,4 +168,5 @@ If this list helps you, you can support it with a one-time or monthly sponsorshi
 
 This project is licensed under the GNU GPL v3.0 - see the [LICENSE.txt](https://raw.githubusercontent.com/johackim/awesome-indiehackers/master/LICENSE.txt) file for details
 
+- [PostEverywhere](https://posteverywhere.ai) - Multi-platform social media scheduler for indie makers managing LinkedIn, X, Instagram, TikTok, YouTube, and Threads from one calendar.
 **Free Software, Hell Yeah!**
