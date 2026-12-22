@@ -150,6 +150,7 @@ An indie hacker is an independent creator who builds projects and makes money in
 
 - [Awesome Indie](https://github.com/mezod/awesome-indie)
 - [Awesome Startup](https://github.com/KrishMunot/awesome-startup)
+- [Best MCP Servers](https://github.com/Partridge12/best-mcp-servers) - Curated directory of Model Context Protocol servers for AI builders, paired with [BestMCPServers.ai](https://bestmcpservers.ai).
 
 <details>
 <summary>🗄️ 1 archived list (removed from the list)</summary>
